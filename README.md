@@ -1,4 +1,4 @@
-### Hi, I'm Janne 👋
+### 👋 Hi, I'm Janne 
 
 <!--
 **janneh/janneh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-🛠️ Currently building [Steep](https://steep.app) — analytics that actually feels good to use.
+🛠️ Building [Steep](https://steep.app) — analytics that actually feels good to use.
 
 🌱 Previously: data & product at various startups. Now: making metrics make sense.
 
