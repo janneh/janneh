@@ -19,6 +19,6 @@ Here are some ideas to get you started:
 
 🌱 Previously: data & product at various startups. Now: making metrics make sense.
 
-💛 Passionate about code and the craft of building software.
+💙 Passionate about code and the craft of building software.
 
 📫 You can reach me at janne@steep.app
