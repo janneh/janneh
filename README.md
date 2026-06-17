@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-🛠️ Building [Steep](https://steep.app) — analytics that actually feels good to use.
+🛠️ Building [Steep](https://steep.app) — BI that actually feels good to use.
 
 🌱 Previously: data & product at various startups. Now: making metrics make sense.
 
